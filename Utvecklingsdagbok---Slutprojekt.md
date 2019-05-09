@@ -16,14 +16,19 @@ Vad hade jag problem med?
 
 Vad ska jag göra nästa gång?
 
-###4/4
+### 9/5
 Vad har jag gjort idag?
+* Jag övergav min förra idé och kom på en ny
+* Skissade min nya idé för både mobile och desktop
 
 Vad gick bra?
+*Kom på en idé som jag äntligen är motiverad till att göra
 
 Vad hade jag problem med?
+* -
 
 Vad ska jag göra nästa gång?
+* Nästa gång ska jag ta bort det lilla jag redan kodat och börja på min nya sida
 
 
 
