@@ -23,12 +23,13 @@ Vad har jag gjort idag?
 
 Vad gick bra?
 *Kom på en idé som jag äntligen är motiverad till att göra
+*Började koda och försökte göra headern på sidan
 
 Vad hade jag problem med?
-* -
+* Försökte skapa fyra kolumner med grid men fick det inte att fungera
 
 Vad ska jag göra nästa gång?
-* Nästa gång ska jag ta bort det lilla jag redan kodat och börja på min nya sida
+* Försöka fixa gridproblemet och fortsätta på min header.
 
 
 
