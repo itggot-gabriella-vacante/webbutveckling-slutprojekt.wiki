@@ -22,7 +22,7 @@ Vad har jag gjort idag?
 * Ändrade margin-left på klassen "menu" så den hamnade i mitten av tabletsidan
 * Skapade text.html + boiler plate och länkade ihop den med css
 * Lade till typografiskt innehåll i text.html, såsom listor och paragrafer, med hjälp av taggar (h3, ul, p, etc.)
-* 
+* Lade till pseudoklass för element i desktop-versionen med media query
 
 
 Vad hade jag problem med?
@@ -31,7 +31,8 @@ Vad hade jag problem med?
 * Hade problem med att få fram menyn, fade-layer, etc. och insåg tillslut att jag hade glömt länka ihop main.js med index.html
 * Klassen "menu" visades inte, endast fade-layer visades när jag tryckte på knappen. Löste detta genom att sätta 'regeln' !important på klassen "show". (Inte den bästa lösningen eftersom det kan förstöra när flera jobbar på samma projekt men det fungerade nu)
 * Menyn på desktop hamnade utanför skärmen så ändrade från display: sticky till display: fixed och satte padding-top: 70px för att all text skulle synas
-* 
+* På desktop-versionen var sidan uppdelad i två och hade för många "videocontainer-desktop". Upptäckte att detta berodde på att jag råkat sätta klassen "video" på två ställen i htmldokumentet.
+* Efter att jag satte display: none på alla klasser och element jag inte ville skulle synas på mobile, respektive desktop, upptäckte jag att det inte räckte med att skriva klassen igen i css och ändra innehåll, såsom höjd, bredd m.m. Insåg att jag var tvungen att sätta display: ... för att få fram dem. Detta resulterade i att jag satte display: block eller flex på de flesta av klasserna. Känner inte till ett bättre sätt för att få det att fungera. 
 
 video container desktop
 display:block
