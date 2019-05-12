@@ -1,12 +1,3 @@
-###4/4
-Vad har jag gjort idag?
-
-Vad gick bra?
-
-Vad hade jag problem med?
-
-Vad ska jag göra nästa gång?
-
 ### 12/5
 Vad har jag gjort idag?
 * Fixade problemet med kolumnerna när jag insåg att jag hade glömt sätta display: grid på headern
